@@ -1,0 +1,6 @@
+{
+  "name": "Emotion Catch — English Vocabulary Game",
+  "description": "An interactive classroom vocabulary game helping students learn happy, scared, and angry by catching falling emojis onto labeled plates with cheerful background music, spoken pronunciation, and a class leaderboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
